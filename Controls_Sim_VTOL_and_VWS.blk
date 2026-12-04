@@ -1506,7 +1506,7 @@ controls{
     }
 
     ID_TOGGLE_AA_COMPLEX_MENU{
-      keyboardKey:i=15
+      keyboardKey:i=58
       keyboardKey:i=47
     }
 
@@ -1598,6 +1598,11 @@ controls{
 
     ID_TOGGLE_LASER_DESIGNATOR_TANK{
       keyboardKey:i=39
+    }
+
+    ID_TOGGLE_MFD_WINDOW{
+      keyboardKey:i=58
+      keyboardKey:i=47
     }
 
     ID_TOGGLE_PERIODIC_FLARES{
