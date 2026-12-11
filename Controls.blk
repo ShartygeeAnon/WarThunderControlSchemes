@@ -650,6 +650,16 @@ controls{
       mouseButton:i=3
     }
 
+    ID_MIXTURE_AUTO{
+      keyboardKey:i=54
+      keyboardKey:i=72
+    }
+
+    ID_MIXTURE_AUTO{
+      keyboardKey:i=54
+      keyboardKey:i=80
+    }
+
     ID_MOUSE_AIM_OVERRIDE_ROLL_HELICOPTER{
       keyboardKey:i=48
     }
@@ -3298,6 +3308,7 @@ controls{
 
   params{
     USEROPT_AILERONS_MULTIPLIER:i=100
+    USEROPT_APU_AUTO_DEFAULT_TANK:b=yes
     USEROPT_ATGM_AIM_SENS_HELICOPTER:i=100
     USEROPT_ATGM_AIM_ZOOM_SENS_HELICOPTER:i=100
     USEROPT_ELEVATOR_MULTIPLIER:i=100
@@ -3444,4 +3455,12 @@ settings{
   forceGain:r=0
   cameraShakeMultiplier:r=0
   vrCameraShakeMultiplier:r=1
+  holdBtnToGrabHotas:b=no
+  manualCockpitDoor:b=no
+  manualEngineControls:b=no
+  manualPropPitch:b=yes
+  manualMixture:b=yes
+  manualRadiator:b=yes
+  manualOilRadiator:b=yes
+  manualTurboCharger:b=yes
 }
